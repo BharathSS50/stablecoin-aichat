@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+httpx
+pandas
+pyarrow
+numpy
+statsmodels
+python-dotenv
